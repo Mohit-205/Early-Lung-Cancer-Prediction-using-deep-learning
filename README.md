@@ -1,8 +1,4 @@
-Here’s the **same content rewritten** to support **ResNet, DenseNet, and EfficientNet**, clean and GitHub-ready:
-
----
-
-## Lung Cancer Type Detection
+## Early Lung Cancer Type Prediciton using deep learning
 
 This repository contains a MATLAB app for detecting the type of lung cancer from medical images using pre-trained deep learning models such as **ResNet**, **DenseNet**, and **EfficientNet**. The application uses a lung cancer image dataset to train and fine-tune these models and then classifies lung cancer types when a new image is provided.
 
